@@ -1,2 +1,1 @@
-# HMM-MMC
-HMM-MMC
+# Bayesian-HMMs-for-Market-Regime-Detection-
